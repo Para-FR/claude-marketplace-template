@@ -1,0 +1,7 @@
+{
+  "name": "marketplace-admin",
+  "version": "1.0.0",
+  "description": "Skill pour administrer cette marketplace avec Claude Code : personnaliser, créer des plugins, publier, déployer",
+  "license": "MIT",
+  "author": { "name": "Para-FR" }
+}

@@ -2,11 +2,25 @@
 
 Squelette de **marketplace de plugins Claude Code**, prêt à forker pour créer la marketplace interne de votre équipe.
 
+## Administrer la marketplace avec Claude Code
+
+Le plugin **`marketplace-admin`** fournit le skill `gerer-marketplace`. Ouvrez Claude Code à la racine de ce dépôt : le skill est chargé automatiquement (via `.claude/skills/`). Demandez simplement :
+
+- « Personnalise la marketplace pour l'entreprise Acme, dépôt acme/claude-plugins »
+- « Crée un plugin comptes-rendus avec un skill qui rédige un compte rendu à partir de notes »
+- « Ajoute un serveur MCP au plugin outils-data »
+- « Publie une nouvelle version du plugin comptes-rendus »
+- « Comment déployer la marketplace sur les postes de l'équipe ? »
+
+Claude crée les fichiers, met à jour `marketplace.json`, incrémente les versions et lance la validation.
+
 ## Contenu
 
 ```
 .claude-plugin/marketplace.json     Catalogue des plugins
+.claude/skills/gerer-marketplace    Lien vers le skill d'administration (chargé dans ce dépôt)
 plugins/
+  marketplace-admin/                Skill gerer-marketplace : personnaliser, créer, publier, déployer
   exemple-skills/                   Un skill (revue-pr) + un agent (relecteur)
   exemple-hooks/                    Un hook PreToolUse qui bloque l'écriture des .env
 examples/settings.json              À copier dans .claude/settings.json de vos projets
