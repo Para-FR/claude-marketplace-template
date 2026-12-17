@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "marketplace-template",
+  "description": "Squelette de marketplace interne de plugins Claude Code",
+  "owner": { "name": "Para-FR", "url": "https://github.com/Para-FR" },
+  "plugins": [
+    {
+      "name": "exemple-skills",
+      "source": "./plugins/exemple-skills",
+      "description": "Exemple : un skill de revue de PR et un agent relecteur",
+      "category": "productivity",
+      "tags": ["exemple", "revue"]
+    },
+    {
+      "name": "exemple-hooks",
+      "source": "./plugins/exemple-hooks",
+      "description": "Exemple : un hook qui bloque l'écriture dans les fichiers .env",
+      "category": "security",
+      "tags": ["exemple", "hooks"]
+    }
+  ]
+}

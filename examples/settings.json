@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "marketplace-template": {
+      "source": { "source": "github", "repo": "Para-FR/claude-marketplace-template" },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "exemple-skills@marketplace-template": true
+  }
+}

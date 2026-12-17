@@ -1,0 +1,7 @@
+{
+  "name": "exemple-skills",
+  "version": "1.0.0",
+  "description": "Exemple : un skill de revue de PR et un agent relecteur",
+  "license": "MIT",
+  "author": { "name": "Para-FR" }
+}

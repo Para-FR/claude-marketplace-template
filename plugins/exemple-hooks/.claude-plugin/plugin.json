@@ -1,0 +1,7 @@
+{
+  "name": "exemple-hooks",
+  "version": "1.0.0",
+  "description": "Exemple : un hook qui bloque l'écriture dans les fichiers .env",
+  "license": "MIT",
+  "author": { "name": "Para-FR" }
+}
